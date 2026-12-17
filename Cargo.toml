@@ -1,0 +1,397 @@
+[package]
+name = "from-python-to-rust-volume-2"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[dependencies]
+indexmap = "2.14.2"
+itertools = "0.15.0"
+
+# One binary per recipe. Run one with: cargo run --bin r11-04
+# The name is "r", the chapter number, "-" and the recipe number, each with two digits.
+
+[[bin]]
+name = "r11-01"
+path = "11-lists-vec/11.01-create-a-list/main.rs"
+
+[[bin]]
+name = "r11-02"
+path = "11-lists-vec/11.02-read-elements/main.rs"
+
+[[bin]]
+name = "r11-03"
+path = "11-lists-vec/11.03-slice-a-list/main.rs"
+
+[[bin]]
+name = "r11-04"
+path = "11-lists-vec/11.04-add-elements-and-combine-lists/main.rs"
+
+[[bin]]
+name = "r11-05"
+path = "11-lists-vec/11.05-remove-by-position/main.rs"
+
+[[bin]]
+name = "r11-06"
+path = "11-lists-vec/11.06-remove-by-value-or-condition/main.rs"
+
+[[bin]]
+name = "r11-07"
+path = "11-lists-vec/11.07-change-a-list-while-looping-over-it/main.rs"
+
+[[bin]]
+name = "r11-08"
+path = "11-lists-vec/11.08-reverse-and-swap/main.rs"
+
+[[bin]]
+name = "r11-09"
+path = "11-lists-vec/11.09-search-a-list/main.rs"
+
+[[bin]]
+name = "r11-10"
+path = "11-lists-vec/11.10-copy-a-list-and-take-elements-out/main.rs"
+
+[[bin]]
+name = "r11-11"
+path = "11-lists-vec/11.11-pass-a-list-to-a-function/main.rs"
+
+[[bin]]
+name = "r11-12"
+path = "11-lists-vec/11.12-chunks-and-sliding-windows/main.rs"
+
+[[bin]]
+name = "r11-13"
+path = "11-lists-vec/11.13-split-text-into-a-list/main.rs"
+
+[[bin]]
+name = "r11-14"
+path = "11-lists-vec/11.14-join-a-list-into-text/main.rs"
+
+[[bin]]
+name = "r12-01"
+path = "12-loops-in-depth/12.01-loop-with-an-index-or-over-two-lists/main.rs"
+
+[[bin]]
+name = "r12-02"
+path = "12-loops-in-depth/12.02-iterate-over-a-string/main.rs"
+
+[[bin]]
+name = "r12-03"
+path = "12-loops-in-depth/12.03-run-code-when-a-loop-finds-nothing/main.rs"
+
+[[bin]]
+name = "r12-04"
+path = "12-loops-in-depth/12.04-match-with-ranges-tuples-guards-and/main.rs"
+
+[[bin]]
+name = "r12-05"
+path = "12-loops-in-depth/12.05-test-and-bind-in-one-step-unwrap-an-option/main.rs"
+
+[[bin]]
+name = "r12-06"
+path = "12-loops-in-depth/12.06-loop-while-popping/main.rs"
+
+[[bin]]
+name = "r12-07"
+path = "12-loops-in-depth/12.07-early-exit-if-a-pattern-fails/main.rs"
+
+[[bin]]
+name = "r12-08"
+path = "12-loops-in-depth/12.08-unpack-a-list-into-variables/main.rs"
+
+[[bin]]
+name = "r12-09"
+path = "12-loops-in-depth/12.09-match-on-a-value-without-taking-it/main.rs"
+
+[[bin]]
+name = "r13-01"
+path = "13-functions-in-depth/13.01-variable-number-of-arguments/main.rs"
+
+[[bin]]
+name = "r13-02"
+path = "13-functions-in-depth/13.02-default-and-keyword-arguments/main.rs"
+
+[[bin]]
+name = "r13-03"
+path = "13-functions-in-depth/13.03-named-extra-arguments/main.rs"
+
+[[bin]]
+name = "r13-04"
+path = "13-functions-in-depth/13.04-pass-a-function-as-an-argument/main.rs"
+
+[[bin]]
+name = "r13-05"
+path = "13-functions-in-depth/13.05-closures-that-change-outer-variables/main.rs"
+
+[[bin]]
+name = "r13-06"
+path = "13-functions-in-depth/13.06-return-a-function-fix-some-arguments/main.rs"
+
+[[bin]]
+name = "r13-07"
+path = "13-functions-in-depth/13.07-compile-time-functions/main.rs"
+
+[[bin]]
+name = "r13-08"
+path = "13-functions-in-depth/13.08-functions-that-never-return/main.rs"
+
+[[bin]]
+name = "r14-01"
+path = "14-errors-and-exceptions/14.01-handle-an-error/main.rs"
+
+[[bin]]
+name = "r14-02"
+path = "14-errors-and-exceptions/14.02-raise-an-error/main.rs"
+
+[[bin]]
+name = "r14-03"
+path = "14-errors-and-exceptions/14.03-propagate-an-error-up-convert-option-and-result/main.rs"
+
+[[bin]]
+name = "r14-04"
+path = "14-errors-and-exceptions/14.04-chain-operations-on-an-option/main.rs"
+
+[[bin]]
+name = "r14-05"
+path = "14-errors-and-exceptions/14.05-change-an-error-s-type-on-the-way-up/main.rs"
+
+[[bin]]
+name = "r14-06"
+path = "14-errors-and-exceptions/14.06-catch-any-error/main.rs"
+
+[[bin]]
+name = "r14-07"
+path = "14-errors-and-exceptions/14.07-main-that-can-fail-and-exit-codes/main.rs"
+
+[[bin]]
+name = "r14-08"
+path = "14-errors-and-exceptions/14.08-handle-errors-for-a-few-lines-only/main.rs"
+
+[[bin]]
+name = "r14-09"
+path = "14-errors-and-exceptions/14.09-crash-on-purpose/main.rs"
+
+[[bin]]
+name = "r14-10"
+path = "14-errors-and-exceptions/14.10-check-assumptions/main.rs"
+
+[[bin]]
+name = "r14-11"
+path = "14-errors-and-exceptions/14.11-decide-panic-or-result/main.rs"
+
+[[bin]]
+name = "r15-01"
+path = "15-iterators-and-comprehensions/15.01-lazy-and-eager-evaluation/main.rs"
+
+[[bin]]
+name = "r15-02"
+path = "15-iterators-and-comprehensions/15.02-step-through-an-iterator-by-hand/main.rs"
+
+[[bin]]
+name = "r15-03"
+path = "15-iterators-and-comprehensions/15.03-change-elements-while-iterating/main.rs"
+
+[[bin]]
+name = "r15-04"
+path = "15-iterators-and-comprehensions/15.04-get-values-instead-of-references/main.rs"
+
+[[bin]]
+name = "r15-05"
+path = "15-iterators-and-comprehensions/15.05-transform-and-filter-a-list/main.rs"
+
+[[bin]]
+name = "r15-06"
+path = "15-iterators-and-comprehensions/15.06-collect-into-the-type-you-want/main.rs"
+
+[[bin]]
+name = "r15-07"
+path = "15-iterators-and-comprehensions/15.07-parse-many-values-drop-the-failures-or-stop-at-the/main.rs"
+
+[[bin]]
+name = "r15-08"
+path = "15-iterators-and-comprehensions/15.08-nested-comprehensions-and-all-pairs/main.rs"
+
+[[bin]]
+name = "r15-09"
+path = "15-iterators-and-comprehensions/15.09-totals-and-extremes/main.rs"
+
+[[bin]]
+name = "r15-10"
+path = "15-iterators-and-comprehensions/15.10-mean-median-and-standard-deviation/main.rs"
+
+[[bin]]
+name = "r15-11"
+path = "15-iterators-and-comprehensions/15.11-fold-a-sequence-into-one-value/main.rs"
+
+[[bin]]
+name = "r15-12"
+path = "15-iterators-and-comprehensions/15.12-stop-early/main.rs"
+
+[[bin]]
+name = "r16-01"
+path = "16-the-iterator-toolkit/16.01-chain-and-flatten/main.rs"
+
+[[bin]]
+name = "r16-02"
+path = "16-the-iterator-toolkit/16.02-skip-and-take/main.rs"
+
+[[bin]]
+name = "r16-03"
+path = "16-the-iterator-toolkit/16.03-infinite-sequences/main.rs"
+
+[[bin]]
+name = "r16-04"
+path = "16-the-iterator-toolkit/16.04-peek-at-the-next-item/main.rs"
+
+[[bin]]
+name = "r16-05"
+path = "16-the-iterator-toolkit/16.05-running-totals/main.rs"
+
+[[bin]]
+name = "r16-06"
+path = "16-the-iterator-toolkit/16.06-split-into-two-lists/main.rs"
+
+[[bin]]
+name = "r16-07"
+path = "16-the-iterator-toolkit/16.07-consume-an-iterator-twice/main.rs"
+
+[[bin]]
+name = "r16-08"
+path = "16-the-iterator-toolkit/16.08-reverse-an-iterator/main.rs"
+
+[[bin]]
+name = "r16-09"
+path = "16-the-iterator-toolkit/16.09-group-consecutive-items/main.rs"
+
+[[bin]]
+name = "r16-10"
+path = "16-the-iterator-toolkit/16.10-permutations-combinations-product/main.rs"
+
+[[bin]]
+name = "r16-11"
+path = "16-the-iterator-toolkit/16.11-iterator-performance-why-a-chain-costs-no-more/main.rs"
+
+[[bin]]
+name = "r17-01"
+path = "17-sorting-and-searching/17.01-sort-a-list/main.rs"
+
+[[bin]]
+name = "r17-02"
+path = "17-sorting-and-searching/17.02-sort-by-a-key/main.rs"
+
+[[bin]]
+name = "r17-03"
+path = "17-sorting-and-searching/17.03-sort-by-multiple-keys/main.rs"
+
+[[bin]]
+name = "r17-04"
+path = "17-sorting-and-searching/17.04-stable-and-unstable-sort/main.rs"
+
+[[bin]]
+name = "r17-05"
+path = "17-sorting-and-searching/17.05-sort-floats/main.rs"
+
+[[bin]]
+name = "r17-06"
+path = "17-sorting-and-searching/17.06-binary-search/main.rs"
+
+[[bin]]
+name = "r17-07"
+path = "17-sorting-and-searching/17.07-priority-queue/main.rs"
+
+[[bin]]
+name = "r17-08"
+path = "17-sorting-and-searching/17.08-top-n-and-n-smallest/main.rs"
+
+[[bin]]
+name = "r18-01"
+path = "18-dictionaries-hashmap/18.01-create-a-dict/main.rs"
+
+[[bin]]
+name = "r18-02"
+path = "18-dictionaries-hashmap/18.02-look-up-a-key/main.rs"
+
+[[bin]]
+name = "r18-03"
+path = "18-dictionaries-hashmap/18.03-look-up-a-string-key-with-a/main.rs"
+
+[[bin]]
+name = "r18-04"
+path = "18-dictionaries-hashmap/18.04-insert-update-and-delete/main.rs"
+
+[[bin]]
+name = "r18-05"
+path = "18-dictionaries-hashmap/18.05-insert-if-missing-update-in-place/main.rs"
+
+[[bin]]
+name = "r18-06"
+path = "18-dictionaries-hashmap/18.06-count-and-group/main.rs"
+
+[[bin]]
+name = "r18-07"
+path = "18-dictionaries-hashmap/18.07-iterate-keys-values-pairs/main.rs"
+
+[[bin]]
+name = "r18-08"
+path = "18-dictionaries-hashmap/18.08-keep-a-dict-in-order/main.rs"
+
+[[bin]]
+name = "r18-09"
+path = "18-dictionaries-hashmap/18.09-sort-a-dict-by-value/main.rs"
+
+[[bin]]
+name = "r18-10"
+path = "18-dictionaries-hashmap/18.10-merge-two-dicts/main.rs"
+
+[[bin]]
+name = "r18-11"
+path = "18-dictionaries-hashmap/18.11-dict-comprehension-and-inverting-a-dict/main.rs"
+
+[[bin]]
+name = "r18-12"
+path = "18-dictionaries-hashmap/18.12-what-can-be-a-key/main.rs"
+
+[[bin]]
+name = "r18-13"
+path = "18-dictionaries-hashmap/18.13-nested-dicts/main.rs"
+
+[[bin]]
+name = "r18-14"
+path = "18-dictionaries-hashmap/18.14-dispatch-with-a-dict-of-functions/main.rs"
+
+[[bin]]
+name = "r19-01"
+path = "19-sets/19.01-create-a-set/main.rs"
+
+[[bin]]
+name = "r19-02"
+path = "19-sets/19.02-add-remove-and-test/main.rs"
+
+[[bin]]
+name = "r19-03"
+path = "19-sets/19.03-deduplicate-a-list-preserving-order/main.rs"
+
+[[bin]]
+name = "r19-04"
+path = "19-sets/19.04-set-operations/main.rs"
+
+[[bin]]
+name = "r19-05"
+path = "19-sets/19.05-sorted-set/main.rs"
+
+[[bin]]
+name = "r19-06"
+path = "19-sets/19.06-frozen-set/main.rs"
+
+[[bin]]
+name = "r19-07"
+path = "19-sets/19.07-stack-and-queue/main.rs"
+
+[[bin]]
+name = "r19-08"
+path = "19-sets/19.08-two-dimensional-lists/main.rs"
+
+[[bin]]
+name = "r19-09"
+path = "19-sets/19.09-transpose-a-matrix/main.rs"
