@@ -2,6 +2,12 @@
 
 The programs for Volume 2 of the cookbook *From Python to Rust*. Each of the 96 recipes has a folder with two complete programs, one in Rust and one in Python, that do the same job.
 
+## The book
+
+The recipes, with their explanations, are in *From Python to Rust, Volume 2: Collections and Iteration*, on Kindle: <https://www.amazon.com/dp/B0HV76PCLM>
+
+It follows Volume 1: Values and Text (book: <https://www.amazon.com/dp/B0HWTDS8V9>, code: <https://github.com/RustBase/From-Python-To-Rust-Volume-1>). Volumes 3 (Classes and Projects) and 4 (The Outside World and Advanced Rust) are out on 2 February 2027.
+
 ## What you need
 
 - Rust 1.99 or later (2024 edition), from <https://rustup.rs>
